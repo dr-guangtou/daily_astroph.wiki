@@ -22,5 +22,6 @@ Cosmological constraints from the large-scale weak lensing of SDSS MaxBCG cluste
 
 ## Lectures and Conferences
 
+- [Ushering in DES Cluster Cosmology with redMaPPer by Eduardo Rozo](http://cosmology.lbl.gov/talks/Rozo_13.pdf)
 - [Cosmology with Clusters of Galaxies by Ben Maughan (Undergraduate Level)](http://www.star.bris.ac.uk/bjm/lectures/cluster-cosmology/)
 - [KITP Conference: Astrophysics and Cosmology with Galaxy Clusters](http://online.kitp.ucsb.edu/online/gclusters_c11/)
