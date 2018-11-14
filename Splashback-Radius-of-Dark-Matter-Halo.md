@@ -6,6 +6,8 @@
 
 * Watch [Benedikt Diemer's talk at Harvard/ITC Luncheon (2015-11-05; Youtube link)](https://www.youtube.com/watch?v=o1t7V4u-2fk&frags=pl%2Cwn)
 
+* [A series of splashback radius models have been implemented in Colossus](https://www.pydoc.io/pypi/colossus-1.2.1/autoapi/halo/splashback/index.html)
+
 * Or check this [summary talk given by Andrey Kravtsov:￼ Splashback radius as a physical boundary of clusters](http://www.physics.utah.edu/snowcluster/archive/2018/talks/Kravtsov_splashback.pdf)
 
 ![](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/benedikt_splashback_spherical.png)
