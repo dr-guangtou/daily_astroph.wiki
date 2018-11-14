@@ -4,6 +4,10 @@
 * Read the introduction by [Benedikt Diemer on his webpage](http://www.benediktdiemer.com/research/splashback/):
 > "...A more natural halo boundary is provided by the splashback radius, $R_{\rm sp}$, the radius where particles reach the apocenter of their first orbit after infall...Particles at the apocenter of their first orbit pile up due to their low radial velocity, creating a caustic that manifests itself as a sharp drop in the density profile. This so-called splashback radius represents a clear boundary between matter orbiting in the halo and matter on a first infall toward the halo." 
 
+* Watch [Benedikt Diemer's talk at Harvard/ITC Luncheon (2015-11-05; Youtube link)](https://www.youtube.com/watch?v=o1t7V4u-2fk&frags=pl%2Cwn)
+
+* Or check this [summary talk given by Andrey Kravtsov:￼ Splashback radius as a physical boundary of clusters](http://www.physics.utah.edu/snowcluster/archive/2018/talks/Kravtsov_splashback.pdf)
+
 ![](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/benedikt_splashback_spherical.png)
 
 ### Reviews
