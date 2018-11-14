@@ -33,6 +33,9 @@
 
 ### Observational constraints
 
+![Chang2018](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/chang2018_1.png)
+(Figure from Chang et al. 2018. Claimed detection of splashback radius around redMaPPer clusters using DES)
+
 * [Niikura et al. 2015 - Detection of universality of dark matter profile from Subaru weak lensing measurements of 50 massive clusters](http://adsabs.harvard.edu/abs/2015PASJ...67..103N)
     - No detection of splashback signature. 
 * [More et al. 2016 - Detection of the Splashback Radius and Halo Assembly Bias of Massive Galaxy Clusters](http://adsabs.harvard.edu/abs/2016ApJ...825...39M)
