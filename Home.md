@@ -15,7 +15,6 @@ Collections of Reading Lists
 
 * [Extragalactic globular clusters](https://github.com/dr-guangtou/daily_astroph/wiki/Extragalactic-Globular-Clusters)
 
-* [Ultra-Compact Dwarf Galaxy (UCD)](https://github.com/dr-guangtou/daily_astroph/wiki/Extragalactic-Globular-Clusters)
+* [Ultra-Compact Dwarf Galaxy (UCD)](https://github.com/dr-guangtou/daily_astroph/wiki/Ultra-Compact-Dwarf-Galaxy)
 
 * [Ultra-Diffuse Galaxy (UDG) and other Low Surface Brightness Galaxy (LSB)](https://github.com/dr-guangtou/daily_astroph/wiki/Extragalactic-Globular-Clusters)
-
