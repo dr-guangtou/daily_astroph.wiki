@@ -14,7 +14,20 @@
         - Because the growth of structure is also impacted by non-zero neutrino mass, galaxy cluster abundances can provide **competitive constraints on the sum of neutrino masses**.
     * Difficulties and limitations:
         - To achieve the goal of DES Stage III (IV) requirement, we must be able to measure cluster masses with **5% (2%) precision**. See [Applegate et al. (2014)](http://adsabs.harvard.edu/abs/2014MNRAS.439...48A) (Currently can achieve 7%, but with 20% systematic differences among methods).
-        - Systematic errors in shear measurements tend to be less critical for cluster abundance work than for cosmic shear work (only care about tangential shear). 
+        - Systematic errors in shear measurements tend to be less critical for cluster abundance work than for cosmic shear work (only care about circular averaged tangential shear). 
+        - Key systematic is the **calibration not only of the mean relation between cluster observables (optical, X-ray, or mm signals) and cluster mass, but also the scatter (shape and amplitude) about the mean.**
+        - **Cluster centering** remains an important systematic in optical and/or low resolution experiments (e.g. Planck). (See [Oguri & Takada 2011 about self-calibration](http://adsabs.harvard.edu/abs/2011PhRvD..83b3008O)).
+        - Optical observations benefit from a lower mass detection threshold than X-ray/mm over a large redshift range, which in turn result in improved statistical constraints.
+        - **The synergistic nature of multi-wavelength cluster cosmology will necessarily play a key role in future cluster abundance experiments.** A balanced multi-wavelength approach will be critical to the success of cluster cosmology over the next 10–20 years.
+        - **Self-calibration**: the cluster-clustering signal is itself an observable that one can use to calibrate cluster masses, and which is insensitive to all of the above systematic effects.
+- [Huterer & Shafer 2018 - Dark energy two decades after: observables, probes, consistency tests](http://adsabs.harvard.edu/abs/2018RPPh...81a6901H)
+    * See Section 5.5 Galaxy Clusters
+    * Clusters are **versatile probes of cosmology and astrophysics** and have had an important role in the development of modern cosmology
+    * Recent cluster observations typically do not have enough signal-to-noise to determine the cluster masses directly; instead, **forward-modeling** can be applied to the mass function to recast the theory in the space of observable quantities (e.g. see Evrard et al. 2014).
+    * The mass function’s near-exponential dependence on the power spectrum in the high-mass limit is at the root of the power of clusters to probe the growth of density fluctuations.
+    * (The clusters') two-point correlation function probes the matter power spectrum as well as the growth and geometry factors sensitive to dark energy.
+    * Clusters can also be correlated with background galaxies to probe the growth (Cluster-Galaxy lensing, see [Oguri & Takada 2011](http://adsabs.harvard.edu/abs/2011PhRvD..83b3008O)
+    * The most important uncertainty is typically tied to parameters that describe the scaling relations between mass and observable properties of the cluster (e.g. Flux, temperature).
 
 ## Key Papers
 
