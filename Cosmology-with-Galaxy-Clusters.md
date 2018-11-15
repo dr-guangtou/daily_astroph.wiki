@@ -38,6 +38,7 @@
 
 #### Early stage
 
+- [Wang & Steinhardt 1998 - Cluster Abundance Constraints for Cosmological Models with a Time-varying, Spatially Inhomogeneous Energy Component with Negative Pressure](http://adsabs.harvard.edu/abs/1998ApJ...508..483W)
 - [Haiman, Mohr & Holder 2001, ApJ - Constraints on Cosmological Parameters from Future Galaxy Cluster Surveys](http://adsabs.harvard.edu/abs/2001ApJ...553..545H)
    * **Important**: "Our results indicate a formal statistical uncertainty of ~3% (68% confidence) on both Ωm and w when the SZE survey is combined with either the CMB or SN data; a large number of clusters in the X-ray survey further suppresses the degeneracy between w and both Ωm and h."
 - [Fan & Chiueh 2001 - Determining the Geometry and the Cosmological Parameters of the Universe through Sunyaev-Zeldovich Effect Cluster Counts](http://adsabs.harvard.edu/abs/2001ApJ...550..547F)
@@ -49,6 +50,15 @@
 #### Systematic, (Self-)Calibration
 - [Hu 2003 - Self-consistency and calibration of cluster number count surveys for dark energy](http://adsabs.harvard.edu/abs/2003PhRvD..67h1304H)
     * "we find that the ambiguity from the normalization of the mass-observable relationships, or an extrapolation of external mass-observable determinations from higher masses, can be largely eliminated with a sufficiently deep survey, even allowing for an arbitrary evolution"
+
+- [Wu, Rozo & Wechsler 2008 - The Effects of Halo Assembly Bias on Self-Calibration in Galaxy Cluster Surveys](http://adsabs.harvard.edu/abs/2008ApJ...688..729W)
+    * **Halo assembly bias**: the clustering amplitude of halos depends not only on the halo mass, but also on various secondary variables.
+    * The impact of the secondary dependence is determined by (1) the scatter in the observable-mass relation and (2) the correlation between observable and secondary variables. **Could be important to DES and LSST like survey**
+
+- [Wu, Rozo & Wechsler 2010 - Annealing a Follow-up Program: Improvement of the Dark Energy Figure of Merit for Optical Galaxy Cluster Surveys](Annealing a Follow-up Program: Improvement of the Dark Energy Figure of Merit for Optical Galaxy Cluster Surveys)
+    * Considering clusters selected from optical imaging in the Dark Energy Survey, we find that approximately 200 low-redshift X-ray clusters or massive Sunyaev-Zel'dovich clusters can improve the dark energy figure of merit by 50%, provided that the follow-up mass measurements involve no systematic error.
+    * The scatter in the optical richness–mass distribution, which needs to be made as tight as possible to improve the efficacy of follow-up observations
+
 - [Oguri & Takada 2011, PhRvD - Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties](http://adsabs.harvard.edu/abs/2011PhRvD..83b3008O)
 - [Rozo et al. 2011, ApJ - Stacked Weak Lensing Mass Calibration: Estimators, Systematics, and Impact on Cosmological Parameter Constraints](http://adsabs.harvard.edu/abs/2011ApJ...735..118R)
 
