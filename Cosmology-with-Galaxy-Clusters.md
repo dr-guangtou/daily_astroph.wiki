@@ -1,7 +1,20 @@
 ## Reviews 
 
 - [Cosmological Parameters from Observations of Galaxy Clusters - ARA&A review by Allen, Evrard & Mantz 2011](http://adsabs.harvard.edu/abs/2011ARA%26A..49..409A)  
-- [ Weinberg 2013, PhR - Observational probes of cosmic acceleration](http://adsabs.harvard.edu/abs/2013PhR...530...87W)
+- [Weinberg 2013, PhR - Observational probes of cosmic acceleration](http://adsabs.harvard.edu/abs/2013PhR...530...87W)
+
+- [Huterer et al. 2015 - Growth of cosmic structure: Probing dark energy beyond expansion](http://adsabs.harvard.edu/abs/2015APh....63...23H)
+    * See Section 4.2: Cluster Abundance
+    * The primary importance of clusters in the context of dark energy is their complementarity to geometric probes, i.e. their **ability to distinguish between modified gravity and dark energy models with degenerate expansion histories**. Galaxy clusters are statistically competitive with and often better than other probes. (Fig 5, right panel, the "sweet spot" is z=0.3 - 0.8.
+    * The basic physics behind cluster abundances as a cosmological probe are **conceptually simple**; and A cluster abundance experiment is **conceptually very simple**.
+    * The dependence of the number of galaxy clusters on the **variance of the linear density field** that allows us to utilize galaxy clusters to constrain the growth of structure.
+    * Future surveys will almost certainly rely on **weak lensing mass calibration** to estimate cluster masses.
+    * Other usages of clusters as a cosmological tool:
+        - Galaxy clusters can probe dark energy in other ways as well, most notably by **comparing cluster mass estimates from weak lensing and dynamical methods such as galaxy velocity dispersions**
+        - Because the growth of structure is also impacted by non-zero neutrino mass, galaxy cluster abundances can provide **competitive constraints on the sum of neutrino masses**.
+    * Difficulties and limitations:
+        - To achieve the goal of DES Stage III (IV) requirement, we must be able to measure cluster masses with **5% (2%) precision**. See [Applegate et al. (2014)](http://adsabs.harvard.edu/abs/2014MNRAS.439...48A) (Currently can achieve 7%, but with 20% systematic differences among methods).
+        - Systematic errors in shear measurements tend to be less critical for cluster abundance work than for cosmic shear work (only care about tangential shear). 
 
 ## Key Papers
 
