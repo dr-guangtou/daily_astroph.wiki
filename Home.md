@@ -5,7 +5,9 @@ Collections of Reading Lists
 
 ### Cosmology related
 
-* [Optical and NIR galaxy cluster finder]()
+* [Subhalo abundance matching framework]()
+
+* [Optical and NIR galaxy cluster finder](https://github.com/dr-guangtou/daily_astroph/wiki/Optical-and-NIR-Galaxy-Cluster-Finder)
 
 * [Cosmology with galaxy clusters](https://github.com/dr-guangtou/daily_astroph/wiki/Cosmology-with-Galaxy-Clusters)
 
