@@ -4,12 +4,6 @@
 * Read the introduction by [Benedikt Diemer on his webpage](http://www.benediktdiemer.com/research/splashback/):
 > "...A more natural halo boundary is provided by the splashback radius, $R_{\rm sp}$, the radius where particles reach the apocenter of their first orbit after infall...Particles at the apocenter of their first orbit pile up due to their low radial velocity, creating a caustic that manifests itself as a sharp drop in the density profile. This so-called splashback radius represents a clear boundary between matter orbiting in the halo and matter on a first infall toward the halo." 
 
-* Watch [Benedikt Diemer's talk at Harvard/ITC Luncheon (2015-11-05; Youtube link)](https://www.youtube.com/watch?v=o1t7V4u-2fk&frags=pl%2Cwn)
-
-* [A series of splashback radius models have been implemented in Colossus](https://www.pydoc.io/pypi/colossus-1.2.1/autoapi/halo/splashback/index.html)
-
-* Or check this [summary talk given by Andrey Kravtsov:￼ Splashback radius as a physical boundary of clusters](http://www.physics.utah.edu/snowcluster/archive/2018/talks/Kravtsov_splashback.pdf)
-
 ![](https://github.com/dr-guangtou/daily_astroph/blob/master/figure/benedikt_splashback_spherical.png)
 
 ### Reviews
@@ -56,6 +50,10 @@
     - **Important** Claim detection: "we find strong evidence of a splashback-like steepening of the galaxy density profile"
 * [Contigiani, Hoekstra & Bahe 2018 - Weak lensing constraints on splashback around massive clusters](https://arxiv.org/abs/1809.10045)
     - Unclear, "We do not detect a significant steepening", but gives a constraint.
+* [Shin et al. 2018 arXiv:1811 - Measurement of the Splashback Feature around SZ-selected Galaxy Clusters with DES, SPT and ACT](https://arxiv.org/abs/1811.06081)
+    - **Detection** using galaxy number density profile around SZ selected clusters
+    - `R_sp` consistent with prediction from simulation, in different with optically selected clusters
+    - Blue galaxies show just power law profile without splashback signiture, consistent with first infall
 
 ### About accretion rate 
 
