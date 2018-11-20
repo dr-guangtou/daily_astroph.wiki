@@ -24,3 +24,11 @@ Collections of Reading Lists
 * [Ultra-Compact Dwarf Galaxy (UCD)](https://github.com/dr-guangtou/daily_astroph/wiki/Ultra-Compact-Dwarf-Galaxy)
 
 * [Ultra-Diffuse Galaxy (UDG) and other Low Surface Brightness Galaxy (LSB)](https://github.com/dr-guangtou/daily_astroph/wiki/Extragalactic-Globular-Clusters)
+
+---- 
+
+### Important projects
+
+* [DES - Dark Energy Survey]()
+
+* [KiDS - Kilo-Degree Survey]()
