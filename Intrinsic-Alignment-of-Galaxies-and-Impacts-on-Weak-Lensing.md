@@ -87,3 +87,5 @@ Intrinsic alignments of galaxies in the Horizon-AGN cosmological hydrodynamical 
 * **MassiveBlackII**
     - [Tenneti et al. 2017 - Impact of Baryonic Physics on Intrinsic Alignments](http://adsabs.harvard.edu/abs/2017ApJ...834..169T)
         * We explore the parameter space of the subgrid star formation and feedback model and find remarkable robustness of the observable statistical measures to the details of subgrid physics.
+    - [Tenneti et al. 2016 - Intrinsic alignments of disc and elliptical galaxies in the MassiveBlack-II and Illustris simulations](http://adsabs.harvard.edu/abs/2016MNRAS.462.2668T)
+        * We find that simulated disc galaxies are more oblate in shape and more misaligned with the shape of their host dark matter subhalo when compared with ellipticals. The disc major axis is found to be oriented towards the location of nearby elliptical galaxies. 
