@@ -38,6 +38,11 @@
 
 ### Theoretical 
 
+#### Predictions
+
+- [Pillepich et al. 2018 - Forecasts on dark energy from the X-ray cluster survey with eROSITA: constraints from counts and clustering](http://adsabs.harvard.edu/abs/2018MNRAS.481..613P)
+    * Fisher information is extracted from the number density and spatial clustering of a photon-count-limited sample of clusters of galaxies up to z ˜ 2. We consider different scenarios for the availability of (i) X-ray follow-up observations, (ii) photometric and spectroscopic redshifts, and (iii) accurate knowledge of the observable - mass relation down to the scale of galaxy groups, but no additional observation-related systematics are taken into account.
+
 #### Early stage
 
 - [Wang & Steinhardt 1998 - Cluster Abundance Constraints for Cosmological Models with a Time-varying, Spatially Inhomogeneous Energy Component with Negative Pressure](http://adsabs.harvard.edu/abs/1998ApJ...508..483W)
