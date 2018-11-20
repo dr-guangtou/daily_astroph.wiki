@@ -13,6 +13,8 @@ Collections of Reading Lists
 
 * [Splashback radius of dark matter halo](https://github.com/dr-guangtou/daily_astroph/wiki/Splashback-Radius-of-Dark-Matter-Halo)
 
+* [Intrinsic alignment of galaxies and impacts on weak lensing](https://github.com/dr-guangtou/daily_astroph/wiki/Intrinsic-Alignment-of-Galaxies-and-Impacts-on-Weak-Lensing)
+
 ----
 
 ### Extragalactic topics 
