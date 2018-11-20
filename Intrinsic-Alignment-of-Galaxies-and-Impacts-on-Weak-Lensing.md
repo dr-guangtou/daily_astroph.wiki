@@ -83,3 +83,7 @@
 Intrinsic alignments of galaxies in the Horizon-AGN cosmological hydrodynamical simulation](http://adsabs.harvard.edu/abs/2015MNRAS.454.2736C)
         * We find that spheroidal galaxies in the simulation show a tendency to be aligned radially towards overdensities in the dark matter density field and other spheroidals.
         * Disc galaxies show a tendency to be oriented tangentially around spheroidals in three dimensions.
+
+* **MassiveBlackII**
+    - [Tenneti et al. 2017 - Impact of Baryonic Physics on Intrinsic Alignments](http://adsabs.harvard.edu/abs/2017ApJ...834..169T)
+        * We explore the parameter space of the subgrid star formation and feedback model and find remarkable robustness of the observable statistical measures to the details of subgrid physics.
