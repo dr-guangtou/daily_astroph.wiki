@@ -162,5 +162,7 @@ Cosmological constraints from the large-scale weak lensing of SDSS MaxBCG cluste
     * Optical selection allows detection of low mass systems; more abundant == better weak lensing halo mass == Better cosmology. Finding clusters in the optical maximizes the cosmological information that can be drawn from clusters. 
     * Centering cluster is hard!
 
+- [SLAC-2017 Conference on Cluster Cosmology](https://cmb-s4.org/wiki/index.php/SLAC-2017:Clusters)
+
 - [Cosmology with Clusters of Galaxies by Ben Maughan (Undergraduate Level)](http://www.star.bris.ac.uk/bjm/lectures/cluster-cosmology/)
 - [KITP Conference: Astrophysics and Cosmology with Galaxy Clusters](http://online.kitp.ucsb.edu/online/gclusters_c11/)
