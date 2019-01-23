@@ -3,7 +3,9 @@ Collections of Reading Lists
 
 ----
 
-### Cosmology related
+### Galaxy-Halo Connection and Cosmology Related
+
+* [Halo Assembly Bias](https://github.com/dr-guangtou/daily_astroph/wiki/Halo-Assembly-Bias-(Secondary-and-others))
 
 * [Subhalo abundance matching framework](https://github.com/dr-guangtou/daily_astroph/wiki/Subhalo-Abundance-Matching-Technique)
 
